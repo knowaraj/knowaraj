@@ -1,10 +1,10 @@
 ![logo](https://github.com/knowaraj/knowaraj/blob/main/banner.png)
 <h1 align="center">Hi , I'm Araj Dulal</h1>
-<h3 align="center">A Learner who want to be a Programmer.</h3>
+<h3 align="center">Developer.</h3>
 
 - 💻 I’m currently learning **TS**
 
-- 🤝 I'd love to learn work with you on **React/Next/Nest**
+- 🤝 I'd love to learn work with you on **React/Next/Nest/Vibecode**
 
 - 📩 Reach me through : **sendmailtoaraj@gmail.com**
 
