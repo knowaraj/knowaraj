@@ -4,7 +4,7 @@
 
 - 💻 I’m currently learning **TS**
 
-- 🤝 I'd love to learn work with you on **React/Next/Nest/Vibecode**
+- 🤝 I'd love to learn work with you on **React/Next/Nest**
 
 - 📩 Reach me through : **sendmailtoaraj@gmail.com**
 
